@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مقهى السعادة — نكهة ودفء لكل لحظة</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="#">مقهى <span>السعادة</span></a>
+      <nav class="main-nav" id="mainNav">
+        <a href="#home">الرئيسية</a>
+        <a href="products.html">المنتجات</a>
+        <a href="#about">من نحن</a>
+        <a href="#contact">تواصل</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="قائمة">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner container">
+        <h1>قهوة مميزة وحلويات طازجة — لحظات تستحق الاحتفاء</h1>
+        <p class="lead">من حبوب مختارة إلى فناجين تقدم بحب — نقدم مشروبات وحلويات طازجة لترافق صباحك ومساءك.</p>
+        <a class="btn btn-primary" href="products.html">اطّلع على منتجاتنا</a>
+      </div>
+    </section>
+
+    <section class="products container" id="products">
+      <h2 class="section-title">منتجاتنا المميزة</h2>
+      <div class="products-controls">
+        <button id="showProductsBtn" class="btn btn-primary">عرض المنتجات</button>
+        <p class="muted-note">العروض الخاصة تظهر هنا — اضغط على "عرض المنتجات" لاختيار نوع المنتج الذي تريده</p>
+      </div>
+      <div id="bestSellers" class="best-sellers" aria-label="الأكثر مبيعا" role="region">
+        <h3 class="section-subtitle">الأكثر مبيعا</h3>
+        <div class="best-grid"></div>
+      </div>
+      <div id="discounts" class="discounts" aria-label="عروض خصيصا لك" role="region">
+        <h3 class="section-subtitle">عروض خصيصا لك</h3>
+        <div class="discount-grid"></div>
+      </div>
+      <div id="featuredCarousel" class="featured-carousel" aria-label="عروض اليوم" role="region"></div>
+      <div class="filter-bar" role="toolbar" aria-label="تصفية المنتجات">
+        <button class="filter-btn btn btn-secondary active" data-filter="all" type="button" aria-pressed="true">الكل</button>
+        <button class="filter-btn btn btn-secondary" data-filter="مخبوزات" type="button" aria-pressed="false">مخبوزات</button>
+        <button class="filter-btn btn btn-secondary" data-filter="حلويات" type="button" aria-pressed="false">حلويات</button>
+        <button class="filter-btn btn btn-secondary" data-filter="مشروبات" type="button" aria-pressed="false">مشروبات</button>
+        <button class="filter-btn btn btn-secondary" data-filter="ساندويتشات" type="button" aria-pressed="false">ساندويتشات</button>
+      </div>
+      <div class="grid">
+        <section class="category-section" data-category="مخبوزات">
+          <h3 class="category-title">مخبوزات</h3>
+          <div class="category-grid">
+
+        <article class="card" data-category="مخبوزات" data-best="true">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>خبز بلدي</h3>
+            <span class="category-tag">مخبوزات</span>
+            <p class="product-desc">خبز بلدي طازج يومياً من مكونات محلية وبدون مواد حافظة. نعجن العجينة بتروٍ ونخبزها في أفراننا التقليدية لضمان قوام هش ونكهة غنية. مناسب لجميع وجباتك اليومية ويحتفظ بطعمه لساعات.</p>
+            <p class="price">12 ر.س</p>
+            <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="مخبوزات" data-featured="true" data-discount="25" data-best="true">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>كرواسون زبدة <span class="discount-badge">-25%</span></h3>
+            <span class="category-tag">مخبوزات</span>
+            <p class="product-desc">كرواسون هشّ ومقرمش، مصنوع من زبدة عالية الجودة. الطبقات رقيقة ومحمصة حتى الحصول على اللون الذهبي المثالي. مثالي مع فنجان قهوة في الصباح أو كتحلية خفيفة خلال اليوم.</p>
+            <div class="price-wrap"><p class="price"><span class="orig-price">8 ر.س</span> <span class="discount-price">6 ر.س</span></p></div>
+            <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+          </div>
+        </article>
+
+
+        <article class="card" data-category="مخبوزات" data-featured="true" data-discount="15" data-best="true">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>بان كيك توت <span class="discount-badge">-15%</span></h3>
+            <span class="category-tag">مخبوزات</span>
+            <p class="product-desc">بان كيك fluffy مغطى بتوت بري طازج وصلصة العسل. مثالي لوجبة الفطور أو وجبة خفيفة حلوة. يقدّم مع زبدة أو شراب القيقب حسب الطلب.</p>
+            <div class="price-wrap"><p class="price"><span class="orig-price">18 ر.س</span> <span class="discount-price">15 ر.س</span></p></div>
+            <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="مخبوزات">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>فطيرة جبنة</h3>
+            <span class="category-tag">مخبوزات</span>
+            <p class="product-desc">فطيرة جبنة كريمية مغلّفة بعجينة هشة ومحشوة بخلطة جبن مميزة. مثالية مع الشاي أو كوجبة خفيفة. متاحة بأحجام متعددة حسب الطلب.</p>
+            <p class="price">14 ر.س</p>
+            <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="مخبوزات" data-featured="true" data-discount="10">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>بريوش شوكولاتة <span class="discount-badge">-10%</span></h3>
+            <span class="category-tag">مخبوزات</span>
+            <p class="product-desc">بريوش هش محشو بصلصة شوكولاتة داكنة، مخبوز يومياً لتكون الطبقة الخارجية مقرمشة والداخل لين. مناسب جداً مع قهوة الصباح.</p>
+            <div class="price-wrap"><p class="price"><span class="orig-price">10 ر.س</span> <span class="discount-price">9 ر.س</span></p></div>
+            <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+          </div>
+        </article>
+
+          </div>
+        </section>
+
+        <section class="category-section" data-category="حلويات">
+          <h3 class="category-title">حلويات</h3>
+          <div class="category-grid">
+        <article class="card" data-category="حلويات">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>كيك احتفالي <span class="discount-badge">-20%</span></h3>
+            <span class="category-tag">حلويات</span>
+            <p class="product-desc">اطلب كيكك بتصميم خاص لمناسباتك، بالنكهات المفضلة لديك. نعمل على كل تفصيلة من التزيين لضمان مظهر أنيق وطعم يفوق التوقعات. نوفر خيارات خالية من المكسرات أو نباتية حسب الطلب.</p>
+            <div class="price-wrap"><p class="price"><span class="orig-price">85 ر.س</span> <span class="discount-price">68 ر.س</span></p></div>
+            <a class="btn btn-secondary" href="#contact">اطلب تصميم</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="مخبوزات">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>صمون ومعجنات</h3>
+            <span class="category-tag">مخبوزات</span>
+            <p class="product-desc">مجموعات متنوعة لوجباتك الصباحية أو العائلية. نستخدم وصفات محلية تقليدية مع لمسات عصرية تُعطي مذاقًا مميزًا. تتوفر خيارات محشوة بالجبنة أو اللحمة أو السبانخ.</p>
+            <p class="price">من 5 ر.س</p>
+            <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="مشروبات" data-featured="true" data-discount="20">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>قهوة كولد برو <span class="discount-badge">-20%</span></h3>
+            <span class="category-tag">مشروبات</span>
+            <p class="product-desc">قهوة كولد برو باردة ومركزة تُعدّ ببطء لتكشف عن نكهات ناعمة وخالية من المرارة. نقدمها مع ثلج وماتش بالسكر أو حليب نباتي حسب الطلب. خيار مثالي للصيف أو لمحبي القهوة النظيفة والمنعشة.</p>
+            <div class="price-wrap"><p class="price"><span class="orig-price">15 ر.س</span> <span class="discount-price">12 ر.س</span></p></div>
+            <a class="btn btn-secondary" href="#contact">اطلب عبر واتساب</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="مشروبات" data-best="true">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>شاي عربي</h3>
+            <span class="category-tag">مشروبات</span>
+            <p class="product-desc">شاي عربي عطري مع لمسة من الهيل أو النعناع حسب اختيارك. نستخدم أوراق شاي مختارة وماء نقي ليحافظ على الطعم الأصيل. يُقدَّم ساخناً لراحة ودفء في كل فنجان.</p>
+            <p class="price">7 ر.س</p>
+            <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="مشروبات">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>عصير برتقال طازج</h3>
+            <span class="category-tag">مشروبات</span>
+            <p class="product-desc">عصير برتقال طازج معصور يومياً من فواكه مختارة. لا نضيف سكرًا صناعيًا لضمان نكهة نقية وطبيعية. مثالي مع الفطور أو كمنعش صباحي للعائلة.</p>
+            <p class="price">10 ر.س</p>
+            <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+          </div>
+        </article>
+
+        <!-- Product 8 -->
+        <article class="card" data-id="8">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <div class="product-view">
+              <h3 class="product-name">مافن بالشوكولاتة</h3>
+              <span class="category-tag">حلويات</span>
+              <p class="product-desc">مافن طري غني بالشوكولاتة الداكنة وقلب لين يذوب في الفم. نخبزه يومياً ونستخدم مكونات عالية الجودة لتحصل على قوام مثالي. مناسب جداً للمناسبات أو كتحلية مع القهوة.</p>
+              <p class="price">12 ر.س</p>
+              <div class="actions">
+                <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 9 -->
+        <article class="card" data-id="9">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <div class="product-view">
+              <h3 class="product-name">لفة قرفة</h3>
+              <span class="category-tag">حلويات</span>
+              <p class="product-desc">لفة قرفة محلاة بطبقة من السكر والقرفة المميزة وتُخبز لتصبح هشة من الخارج وطريّة من الداخل. نستخدم خليط قرفة مختار لإعطاء نكهة معقّدة ومريحة. تُقدّم ساخنة لتستمتع بأفضل نكهة.</p>
+              <p class="price">9 ر.س</p>
+              <div class="actions">
+                <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="حلويات" data-featured="true" data-discount="20">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>تارت ليمون <span class="discount-badge">-20%</span></h3>
+            <span class="category-tag">حلويات</span>
+            <p class="product-desc">تارت ليمون منعش بقشرة مقرمشة وحشوة ليمون كريمية متوازنة الحموضة. يُقدَّم مع قشر ليمون مبشور وخبز طازج. مثالي بعد الوجبات أو كتحلية خفيفة.</p>
+            <div class="price-wrap"><p class="price"><span class="orig-price">24 ر.س</span> <span class="discount-price">19 ر.س</span></p></div>
+            <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="حلويات">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>براوني شيك</h3>
+            <span class="category-tag">حلويات</span>
+            <p class="product-desc">براوني غني بالشيكولاتة بقوام كثيف ورطب، يعلوه شعار شوكولاتة ذائبة. يقدم مع آيس كريم فانيلا أو صوص شوكولاتة حسب الطلب. مناسب لمحبي الشيكولاتة الداكنة.</p>
+            <p class="price">13 ر.س</p>
+            <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="حلويات" data-featured="true" data-discount="15">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>كريم برولي <span class="discount-badge">-15%</span></h3>
+            <span class="category-tag">حلويات</span>
+            <p class="product-desc">كريم برولي بسطح كرملة مقرمشة وقوام كريمي ناعم في الداخل. تُحضر بأعلى جودة من الكريمة المحلية وصفار البيض. تُقدّم باردة مع لمسة فواكه حسب الطلب.</p>
+            <div class="price-wrap"><p class="price"><span class="orig-price">28 ر.س</span> <span class="discount-price">24 ر.س</span></p></div>
+            <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+          </div>
+        </article>
+
+          </div>
+        </section>
+
+        <section class="category-section" data-category="مشروبات">
+          <h3 class="category-title">مشروبات</h3>
+          <div class="category-grid">
+        <!-- New cafe-specific products -->
+        <!-- Product 10 -->
+        <article class="card" data-id="10">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <div class="product-view">
+              <h3 class="product-name">اسبريسو</h3>
+              <span class="category-tag">مشروبات</span>
+              <p class="product-desc">اسبريسو مركز وذو كريما ممتازة، محمّصة من حبوب مختارة. يقدم بمفرده أو كأساس لمشروبات اللاتيه والكابتشينو. مثالي لمحبي القهوة القوية والنقية.</p>
+              <p class="price">6 ر.س</p>
+              <div class="actions">
+                <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="مشروبات">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>لاتيه</h3>
+            <span class="category-tag">مشروبات</span>
+            <p class="product-desc">لاتيه ناعم متوازن بحجم الحليب المثالي ومنزوع بالرغوة الخفيفة. يمكن تخصيصه بالحليب العادي أو النباتي ونكهات الفانيلا أو الكراميل. مشروب مريح عند الجلوس أو عند العمل.</p>
+            <p class="price">14 ر.س</p>
+            <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="مشروبات">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>كابتشينو</h3>
+            <span class="category-tag">مشروبات</span>
+            <p class="product-desc">كابتشينو متوازن مع رغوة كثيفة وقوام كريمي، مزين برشة قرفة أو مسحوق الكاكاو. مناسب لمن يحبون توازن القهوة والحليب في كل رشفة. يقدم ساخناً لضمان أفضل تجربة.</p>
+            <p class="price">14 ر.س</p>
+            <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="مشروبات">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>شوكولاتة ساخنة</h3>
+            <span class="category-tag">مشروبات</span>
+            <p class="product-desc">شوكولاتة ساخنة غنية وحريرية مصنوعة من كاكاو مختار وشيكولاتة عالية الجودة. يمكن إضافة مرزبان أو كريمة خفيفة للنكهة. خيار دافئ ومريح في الأيام الباردة.</p>
+            <p class="price">13 ر.س</p>
+            <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+          </div>
+        </article>
+
+        <!-- Product 14 -->
+        <article class="card" data-id="14">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <div class="product-view">
+              <h3 class="product-name">آيس موكا <span class="discount-badge">-20%</span></h3>
+              <span class="category-tag">مشروبات</span>
+              <p class="product-desc">آيس موكا منعش مع مزيج القهوة والشيكولاتة وحليب مثلج، مُحلى حسب التفضيل. يقدم مع ثلج وطبقة كريمة خفيفة أو صوص شوكولاتة. اختيار راقٍ للذواقة في أيام الصيف.</p>
+              <div class="price-wrap"><p class="price"><span class="orig-price">16 ر.س</span> <span class="discount-price">13 ر.س</span></p></div>
+              <div class="actions">
+                <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="مشروبات">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>شاي مثلج بالليمون</h3>
+            <span class="category-tag">مشروبات</span>
+            <p class="product-desc">شاي مثلج منعش بنكهة الليمون الطبيعي، مُحلى وفق الرغبة ويقدّم مع ثلج طازج. خيار منعش في أيام الصيف والجو الحار. مناسب للعائلة والمجموعات.</p>
+            <p class="price">11 ر.س</p>
+            <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="مشروبات" data-featured="true" data-discount="15">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>لافندر لاتيه <span class="discount-badge">-15%</span></h3>
+            <span class="category-tag">مشروبات</span>
+            <p class="product-desc">لافندر لاتيه ناعم بنفحات اللافندر الخفيفة وقوام الحليب الرقيق. يقدم بارداً أو ساخناً حسب التفضيل. تجربة جديدة لعشّاق النكهات المميزة.</p>
+            <div class="price-wrap"><p class="price"><span class="orig-price">18 ر.س</span> <span class="discount-price">15 ر.س</span></p></div>
+            <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="مشروبات">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>موكافروت</h3>
+            <span class="category-tag">مشروبات</span>
+            <p class="product-desc">مشروب مزيج قهوة وفاكهة بارد، يمنح توازنًا بين الطعم المر للقهوة وعصارة الفاكهة الطازجة. مناسب للصيف ومحبّي التجارب الفريدة. يمكن تخصيصه بالحليب أو الحليب النباتي.</p>
+            <p class="price">20 ر.س</p>
+            <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+          </div>
+        </article>
+
+        <section class="category-section" data-category="ساندويتشات">
+          <h3 class="category-title">ساندويتشات</h3>
+          <div class="category-grid">
+        <article class="card" data-category="ساندويتشات">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>بانيني ساندويتش</h3>
+            <span class="category-tag">ساندويتشات</span>
+            <p class="product-desc">بانيني مشوي مع حشوات متنوعة (جبنة/دجاج/خضروات) يقدم ساخناً ومقرمشاً. مثالي كوجبة خفيفة أو غداء سريع. نصنعه من مكونات طازجة مع صوص خاص لزيادة النكهة.</p>
+            <p class="price">22 ر.س</p>
+            <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="ساندويتشات">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>ساندويتش زعتر</h3>
+            <span class="category-tag">ساندويتشات</span>
+            <p class="product-desc">ساندويتش زعتر عربي مميز مع زيت زيتون وسمسم، يقدم ساخناً أو دافئًا حسب الرغبة. وجبة خفيفة شعبية ومريحة طوال اليوم. مناسب أيضًا كخيار نباتي سريع.</p>
+            <p class="price">9 ر.س</p>
+            <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="ساندويتشات" data-featured="true" data-discount="10">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>ساندويتش دجاج مشوي <span class="discount-badge">-10%</span></h3>
+            <span class="category-tag">ساندويتشات</span>
+            <p class="product-desc">ساندويتش دجاج مشوي متبل بتتبيلة خاصة ويُقدّم مع خضروات طازجة وصلصة منزلية. خيار وجبة رئيسية شهية ومغذية. متاح بحجمين حسب الرغبة.</p>
+            <div class="price-wrap"><p class="price"><span class="orig-price">24 ر.س</span> <span class="discount-price">22 ر.س</span></p></div>
+            <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="ساندويتشات">
+          <div class="no-image" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>ساندويتش نباتي</h3>
+            <span class="category-tag">ساندويتشات</span>
+            <p class="product-desc">ساندويتش نباتي مع خضروات مشوية وحمص وطماطم مجففة، يقدم مع صوص طحينة خفيف. خيار صحي ولذيذ للنباتيين ومحبي النكهات المتوسطية. مناسب للغداء أو كوجبة خفيفة.
+            </p>
+            <p class="price">20 ر.س</p>
+            <a class="btn btn-secondary" href="#contact">اطلب الآن</a>
+          </div>
+        </article>
+
+          </div>
+        </section>
+
+      </div>
+    </section>
+
+    <section class="about container" id="about">
+      <h2 class="section-title">من نحن</h2>
+      <p>نبدأ يومنا باختيار أجود حبوب القهوة والمكونات الطازجة، ونكرّس خبرتنا لصنع مشروبات وحلويات ترضي كل الأذواق. نحمص ونخلط بعناية لنقدم لك فنجانًا متوازنًا ومذاقًا يتذكر. في مقهى السعادة، نؤمن بأن كل لحظة تصبح أطيب مع مشروب دافئ وابتسامة.</p>
+      <ul class="features">
+        <li>مكونات طازجة ومحلية ✅</li>
+        <li>قهوة مُحمصة بعناية يومياً ✅</li>
+        <li>حلويات وكيك حسب الطلب ✅</li>
+      </ul>
+    </section>
+
+    <section class="contact container" id="contact">
+      <h2 class="section-title">تواصل معنا</h2>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>اتصل أو أرسل رسالة</h3>
+          <p>الهاتف: <a href="tel:+966500000000">+966 50 000 0000</a></p>
+          <p>واتساب: <a target="_blank" href="https://wa.me/966500000000">اضغط للرسالة</a></p>
+          <p>العنوان: شارع المثال، المدينة</p>
+          <p>ساعات العمل: 6:00 ص — 9:00 م (كل أيام الأسبوع)</p>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="two-cols">
+            <div class="field">
+              <label for="name">الاسم</label>
+              <input id="name" name="name" type="text" placeholder="اسمك" required>
+            </div>
+            <div class="field">
+              <label for="phone">الهاتف</label>
+              <input id="phone" name="phone" type="tel" placeholder="رقم الهاتف" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="message">الطلب أو الرسالة</label>
+            <textarea id="message" name="message" rows="4" placeholder="كيف يمكننا مساعدتك؟" required></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">أرسل الطلب</button>
+          </div>
+          <p class="form-note" id="formNote" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> مقهى السعادة — كل الحقوق محفوظة</p>
+      <div class="social">
+        <a href="#">انستجرام</a>
+        <a href="#">فيسبوك</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
